@@ -1,0 +1,14 @@
+service\HardwareService.class
+com\mycompany\test1\DashboardFrame.class
+ui\WindowsSetupFrame.class
+ui\UiStyle.class
+service\DownloadInstallService.class
+ui\NetworkSetupFrame.class
+service\WindowsAdminService.class
+com\mycompany\test1\Main.class
+service\WindowsToolService.class
+service\NetworkAdminService.class
+ui\MachineToolsFrame.class
+service\ReportService.class
+model\SoftwareItem.class
+link\ListDownload.class
